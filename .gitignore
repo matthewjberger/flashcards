@@ -1,0 +1,23 @@
+# Build output
+/target/
+/dist/
+
+# Node
+node_modules/
+package-lock.json
+
+# Trunk
+.trunk/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
